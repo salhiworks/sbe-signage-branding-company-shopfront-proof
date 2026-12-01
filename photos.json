@@ -1,0 +1,344 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over a small printed notice and a tool maker's labels (`retouch`).",
+  "photos": [
+    {
+      "id": "storefront",
+      "master": "pexels-32367382.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 32367382,
+        "page": "https://www.pexels.com/photo/modern-empty-storefront-with-large-windows-32367382/",
+        "photographer": "Timothy Huliselan",
+        "profile": "https://www.pexels.com/@timothy-huliselan-205951426/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 4000,
+        "height": 2700
+      },
+      "retouch": [
+        {
+          "left": 90,
+          "top": 1315,
+          "width": 270,
+          "height": 85,
+          "blur": 12,
+          "why": "a small printed door notice (a generic emergency-exit reminder) softened so no words are readable"
+        }
+      ],
+      "widths": [
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "alt": "A shopfront with a plain dark fascia above two whitened display windows and a glass door, on a herringbone brick pavement."
+    },
+    {
+      "id": "neon-cloud",
+      "master": "pexels-5820029.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5820029,
+        "page": "https://www.pexels.com/photo/blue-neon-sign-on-a-wall-5820029/",
+        "photographer": "Maksim Goncharenok",
+        "profile": "https://www.pexels.com/@maksgelatin/"
+      },
+      "crop": {
+        "left": 900,
+        "top": 560,
+        "width": 5400,
+        "height": 3600
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A blue neon-style cloud outline glowing on a dark brick wall."
+    },
+    {
+      "id": "glass-door",
+      "master": "pexels-5511094.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5511094,
+        "page": "https://www.pexels.com/photo/interior-design-of-a-modern-office-5511094/",
+        "photographer": "Mike van Schoonderwalt",
+        "profile": "https://www.pexels.com/@mike-van-schoonderwalt-1884800/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A glass office door and partition covered in a white geometric film, with a meeting room beyond."
+    },
+    {
+      "id": "meeting-film",
+      "master": "pexels-5511129.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5511129,
+        "page": "https://www.pexels.com/photo/an-interior-of-a-meeting-room-5511129/",
+        "photographer": "Mike van Schoonderwalt",
+        "profile": "https://www.pexels.com/@mike-van-schoonderwalt-1884800/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A meeting room with orange chairs, seen past a glass wall patterned with frosted hexagons."
+    },
+    {
+      "id": "wrap-blue",
+      "master": "pexels-10162529.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 10162529,
+        "page": "https://www.pexels.com/photo/a-man-holding-a-power-tool-and-blue-sheet-10162529/",
+        "photographer": "Auto Records",
+        "profile": "https://www.pexels.com/@autorecords/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 460,
+        "width": 8192,
+        "height": 5004
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Gloved hands smoothing a glossy blue vinyl film over a car bonnet with a heat gun."
+    },
+    {
+      "id": "wrap-white",
+      "master": "pexels-10126661.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 10126661,
+        "page": "https://www.pexels.com/photo/person-wrapping-car-hood-with-paper-10126661/",
+        "photographer": "Auto Records",
+        "profile": "https://www.pexels.com/@autorecords/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 520,
+        "width": 8192,
+        "height": 4944
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A gloved hand drawing a sheet of white vinyl across a dark car bonnet in a workshop."
+    },
+    {
+      "id": "floor-arrows",
+      "master": "pexels-31951943.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 31951943,
+        "page": "https://www.pexels.com/photo/colorful-indoor-corridor-with-directional-arrows-31951943/",
+        "photographer": "Jan van der Wolf",
+        "profile": "https://www.pexels.com/@jan-van-der-wolf-11680885/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Yellow arrows on black discs and a dashed centre line on the grey floor of a corridor with pink walls."
+    },
+    {
+      "id": "red-arrow",
+      "master": "pexels-16052956.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 16052956,
+        "page": "https://www.pexels.com/photo/a-white-arrow-in-a-red-circle-showing-the-direction-16052956/",
+        "photographer": "Jan van der Wolf",
+        "profile": "https://www.pexels.com/@jan-van-der-wolf-11680885/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A red disc with a white arrow pointing down and to the right, mounted below a dark band on a pale wall."
+    },
+    {
+      "id": "pictograms",
+      "master": "pexels-10386682.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 10386682,
+        "page": "https://www.pexels.com/photo/information-signs-on-wall-10386682/",
+        "photographer": "Jan van der Wolf",
+        "profile": "https://www.pexels.com/@jan-van-der-wolf-11680885/"
+      },
+      "crop": {
+        "left": 300,
+        "top": 800,
+        "width": 2800,
+        "height": 2600
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Black-and-white pictogram panels for toilets and a lift beside an orange arrow on a white wall."
+    },
+    {
+      "id": "letterpress",
+      "master": "pexels-4140919.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4140919,
+        "page": "https://www.pexels.com/photo/old-cabinet-drawers-with-retro-letterpress-4140919/",
+        "photographer": "Erik Mclean",
+        "profile": "https://www.pexels.com/@introspectivedsgn/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Wooden letterpress blocks — two ampersands, a compass rose and loose letters — in an old type drawer."
+    },
+    {
+      "id": "router",
+      "master": "pexels-7480239.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7480239,
+        "page": "https://www.pexels.com/photo/close-up-shot-of-cnc-machine-7480239/",
+        "photographer": "cottonbro studio",
+        "profile": "https://www.pexels.com/@cottonbro/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "The spindle and bit of a CNC router above a cut sheet in a workshop."
+    },
+    {
+      "id": "cutting",
+      "master": "pexels-6653999.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6653999,
+        "page": "https://www.pexels.com/photo/a-person-cutting-a-black-material-6653999/",
+        "photographer": "cottonbro studio",
+        "profile": "https://www.pexels.com/@cottonbro/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Fingers holding a steel rule while a scalpel cuts along it through a dark sheet."
+    },
+    {
+      "id": "level",
+      "master": "pexels-4981785.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4981785,
+        "page": "https://www.pexels.com/photo/a-person-using-spirit-level-4981785/",
+        "photographer": "Antoni Shkraba",
+        "profile": "https://www.pexels.com/@shkrabaanthony/"
+      },
+      "crop": {
+        "left": 1500,
+        "top": 0,
+        "width": 2500,
+        "height": 2667
+      },
+      "retouch": [
+        {
+          "left": 1560,
+          "top": 1270,
+          "width": 220,
+          "height": 150,
+          "blur": 12,
+          "why": "the maker’s model name printed on the level"
+        },
+        {
+          "left": 1900,
+          "top": 1150,
+          "width": 520,
+          "height": 230,
+          "blur": 12,
+          "why": "the maker’s printed labels on the level"
+        }
+      ],
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Hands in white gloves holding a long spirit level flat against a white wall."
+    },
+    {
+      "id": "liverpool",
+      "master": "pexels-24781896.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 24781896,
+        "page": "https://www.pexels.com/photo/empty-downtown-street-with-tenements-in-liverpool-in-england-24781896/",
+        "photographer": "Balázs Gábor",
+        "profile": "https://www.pexels.com/@gaborbalazs97/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600,
+        2000
+      ],
+      "alt": "A long Georgian terrace of red-brick houses with black railings in Liverpool, the street running away towards the city centre."
+    },
+    {
+      "id": "neon-peace",
+      "master": "pexels-7688358.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7688358,
+        "page": "https://www.pexels.com/photo/close-up-of-a-neon-sign-7688358/",
+        "photographer": "Taryn Elliott",
+        "profile": "https://www.pexels.com/@taryn-elliott/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "A pink neon-style hand making a peace sign, glowing on a pale tiled wall."
+    },
+    {
+      "id": "swatches",
+      "master": "pexels-6583363.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6583363,
+        "page": "https://www.pexels.com/photo/hand-of-a-person-fanning-color-swatches-6583363/",
+        "photographer": "cottonbro studio",
+        "profile": "https://www.pexels.com/@cottonbro/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "A hand fanning out a deck of colour swatches over woven fabric samples."
+    }
+  ]
+}

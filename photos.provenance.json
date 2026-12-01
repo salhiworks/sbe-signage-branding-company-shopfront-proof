@@ -1,0 +1,430 @@
+{
+  "about": "Provenance of every bundled photograph of signage-branding-company-shopfront-proof: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/signage-branding-company-shopfront-proof/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-29",
+  "originals": [
+    {
+      "master": "pexels-32367382.jpg",
+      "source": "pexels",
+      "pexelsId": 32367382,
+      "page": "https://www.pexels.com/photo/modern-empty-storefront-with-large-windows-32367382/",
+      "photographer": "Timothy Huliselan",
+      "photographerProfile": "https://www.pexels.com/@timothy-huliselan-205951426/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/32367382/pexels-photo-32367382.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4000,
+      "height": 3000,
+      "sha256": "7b9a6026aae6cd9586c4f4ca5e76a41c907724266e92b44d2289c782d47b08eb",
+      "generated": false,
+      "uses": [
+        {
+          "id": "storefront",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 4000,
+            "height": 2700
+          },
+          "retouch": [
+            {
+              "left": 90,
+              "top": 1315,
+              "width": 270,
+              "height": 85,
+              "blur": 12,
+              "why": "a small printed door notice (a generic emergency-exit reminder) softened so no words are readable"
+            }
+          ],
+          "alt": "A shopfront with a plain dark fascia above two whitened display windows and a glass door, on a herringbone brick pavement."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5820029.jpg",
+      "source": "pexels",
+      "pexelsId": 5820029,
+      "page": "https://www.pexels.com/photo/blue-neon-sign-on-a-wall-5820029/",
+      "photographer": "Maksim Goncharenok",
+      "photographerProfile": "https://www.pexels.com/@maksgelatin/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5820029/pexels-photo-5820029.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6720,
+      "height": 4480,
+      "sha256": "a62c8721989718eacd2152939680d00f0bddcc59416fd54055053ba1e8120432",
+      "generated": false,
+      "uses": [
+        {
+          "id": "neon-cloud",
+          "crop": {
+            "left": 900,
+            "top": 560,
+            "width": 5400,
+            "height": 3600
+          },
+          "retouch": [],
+          "alt": "A blue neon-style cloud outline glowing on a dark brick wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5511094.jpg",
+      "source": "pexels",
+      "pexelsId": 5511094,
+      "page": "https://www.pexels.com/photo/interior-design-of-a-modern-office-5511094/",
+      "photographer": "Mike van Schoonderwalt",
+      "photographerProfile": "https://www.pexels.com/@mike-van-schoonderwalt-1884800/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5511094/pexels-photo-5511094.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5406,
+      "height": 3196,
+      "sha256": "89522aad695837a27d669256331bb240a2e5b67edca9365f2808c900b7b78f92",
+      "generated": false,
+      "uses": [
+        {
+          "id": "glass-door",
+          "crop": null,
+          "retouch": [],
+          "alt": "A glass office door and partition covered in a white geometric film, with a meeting room beyond."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5511129.jpg",
+      "source": "pexels",
+      "pexelsId": 5511129,
+      "page": "https://www.pexels.com/photo/an-interior-of-a-meeting-room-5511129/",
+      "photographer": "Mike van Schoonderwalt",
+      "photographerProfile": "https://www.pexels.com/@mike-van-schoonderwalt-1884800/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5511129/pexels-photo-5511129.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "607ece0dd502b49209b0e3af48dd1cd7849d13150da5b7ff8348e0398b212b1d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "meeting-film",
+          "crop": null,
+          "retouch": [],
+          "alt": "A meeting room with orange chairs, seen past a glass wall patterned with frosted hexagons."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10162529.jpg",
+      "source": "pexels",
+      "pexelsId": 10162529,
+      "page": "https://www.pexels.com/photo/a-man-holding-a-power-tool-and-blue-sheet-10162529/",
+      "photographer": "Auto Records",
+      "photographerProfile": "https://www.pexels.com/@autorecords/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10162529/pexels-photo-10162529.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 8192,
+      "height": 5464,
+      "sha256": "81922bed30ee5de9e70bd1ee82608e4dbc002ec57313e1cd749be73de0334fc3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "wrap-blue",
+          "crop": {
+            "left": 0,
+            "top": 460,
+            "width": 8192,
+            "height": 5004
+          },
+          "retouch": [],
+          "alt": "Gloved hands smoothing a glossy blue vinyl film over a car bonnet with a heat gun."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10126661.jpg",
+      "source": "pexels",
+      "pexelsId": 10126661,
+      "page": "https://www.pexels.com/photo/person-wrapping-car-hood-with-paper-10126661/",
+      "photographer": "Auto Records",
+      "photographerProfile": "https://www.pexels.com/@autorecords/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10126661/pexels-photo-10126661.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 8192,
+      "height": 5464,
+      "sha256": "67c9ef7bb03871310aefb001031f6b4a943719c969284ddf316450cf86c455b8",
+      "generated": false,
+      "uses": [
+        {
+          "id": "wrap-white",
+          "crop": {
+            "left": 0,
+            "top": 520,
+            "width": 8192,
+            "height": 4944
+          },
+          "retouch": [],
+          "alt": "A gloved hand drawing a sheet of white vinyl across a dark car bonnet in a workshop."
+        }
+      ]
+    },
+    {
+      "master": "pexels-31951943.jpg",
+      "source": "pexels",
+      "pexelsId": 31951943,
+      "page": "https://www.pexels.com/photo/colorful-indoor-corridor-with-directional-arrows-31951943/",
+      "photographer": "Jan van der Wolf",
+      "photographerProfile": "https://www.pexels.com/@jan-van-der-wolf-11680885/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/31951943/pexels-photo-31951943.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5777,
+      "height": 3851,
+      "sha256": "4a4bd7e4c4f66e458b31842e378d45331fa5d4b159a603faa38b5d1f4ede4422",
+      "generated": false,
+      "uses": [
+        {
+          "id": "floor-arrows",
+          "crop": null,
+          "retouch": [],
+          "alt": "Yellow arrows on black discs and a dashed centre line on the grey floor of a corridor with pink walls."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16052956.jpg",
+      "source": "pexels",
+      "pexelsId": 16052956,
+      "page": "https://www.pexels.com/photo/a-white-arrow-in-a-red-circle-showing-the-direction-16052956/",
+      "photographer": "Jan van der Wolf",
+      "photographerProfile": "https://www.pexels.com/@jan-van-der-wolf-11680885/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16052956/pexels-photo-16052956.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "1473d6cbeb1d867c1e9e9a9c53f39ba957a0b1cddd16fcf8e876bf2d647596fb",
+      "generated": false,
+      "uses": [
+        {
+          "id": "red-arrow",
+          "crop": null,
+          "retouch": [],
+          "alt": "A red disc with a white arrow pointing down and to the right, mounted below a dark band on a pale wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10386682.jpg",
+      "source": "pexels",
+      "pexelsId": 10386682,
+      "page": "https://www.pexels.com/photo/information-signs-on-wall-10386682/",
+      "photographer": "Jan van der Wolf",
+      "photographerProfile": "https://www.pexels.com/@jan-van-der-wolf-11680885/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10386682/pexels-photo-10386682.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5952,
+      "height": 3968,
+      "sha256": "6b8efb335d5659dc220416228da70f676c3a43ce5053ba1460e3343474538b0e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "pictograms",
+          "crop": {
+            "left": 300,
+            "top": 800,
+            "width": 2800,
+            "height": 2600
+          },
+          "retouch": [],
+          "alt": "Black-and-white pictogram panels for toilets and a lift beside an orange arrow on a white wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4140919.jpg",
+      "source": "pexels",
+      "pexelsId": 4140919,
+      "page": "https://www.pexels.com/photo/old-cabinet-drawers-with-retro-letterpress-4140919/",
+      "photographer": "Erik Mclean",
+      "photographerProfile": "https://www.pexels.com/@introspectivedsgn/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4140919/pexels-photo-4140919.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5461,
+      "height": 3641,
+      "sha256": "e6855caaabe2d5faf951ceee41993b90a93ebb02e6b4b5e0b81c2e56a0e897ad",
+      "generated": false,
+      "uses": [
+        {
+          "id": "letterpress",
+          "crop": null,
+          "retouch": [],
+          "alt": "Wooden letterpress blocks — two ampersands, a compass rose and loose letters — in an old type drawer."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7480239.jpg",
+      "source": "pexels",
+      "pexelsId": 7480239,
+      "page": "https://www.pexels.com/photo/close-up-shot-of-cnc-machine-7480239/",
+      "photographer": "cottonbro studio",
+      "photographerProfile": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7480239/pexels-photo-7480239.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "c34ca8388cab24749fb62aa134520561c02dac5b7b55119e561914509e97bcc9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "router",
+          "crop": null,
+          "retouch": [],
+          "alt": "The spindle and bit of a CNC router above a cut sheet in a workshop."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6653999.jpg",
+      "source": "pexels",
+      "pexelsId": 6653999,
+      "page": "https://www.pexels.com/photo/a-person-cutting-a-black-material-6653999/",
+      "photographer": "cottonbro studio",
+      "photographerProfile": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6653999/pexels-photo-6653999.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6200,
+      "height": 4133,
+      "sha256": "269b3447f6e838dcab5806765587f7338cd0163e789eb1da5cc39ce53ad80b49",
+      "generated": false,
+      "uses": [
+        {
+          "id": "cutting",
+          "crop": null,
+          "retouch": [],
+          "alt": "Fingers holding a steel rule while a scalpel cuts along it through a dark sheet."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4981785.jpg",
+      "source": "pexels",
+      "pexelsId": 4981785,
+      "page": "https://www.pexels.com/photo/a-person-using-spirit-level-4981785/",
+      "photographer": "Antoni Shkraba",
+      "photographerProfile": "https://www.pexels.com/@shkrabaanthony/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4981785/pexels-photo-4981785.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4000,
+      "height": 2667,
+      "sha256": "5ecdff2200c950c8922702b04dbc41ed5e9d0a8bac523e9d04e608630f3a973c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "level",
+          "crop": {
+            "left": 1500,
+            "top": 0,
+            "width": 2500,
+            "height": 2667
+          },
+          "retouch": [
+            {
+              "left": 1560,
+              "top": 1270,
+              "width": 220,
+              "height": 150,
+              "blur": 12,
+              "why": "the maker’s model name printed on the level"
+            },
+            {
+              "left": 1900,
+              "top": 1150,
+              "width": 520,
+              "height": 230,
+              "blur": 12,
+              "why": "the maker’s printed labels on the level"
+            }
+          ],
+          "alt": "Hands in white gloves holding a long spirit level flat against a white wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-24781896.jpg",
+      "source": "pexels",
+      "pexelsId": 24781896,
+      "page": "https://www.pexels.com/photo/empty-downtown-street-with-tenements-in-liverpool-in-england-24781896/",
+      "photographer": "Balázs Gábor",
+      "photographerProfile": "https://www.pexels.com/@gaborbalazs97/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/24781896/pexels-photo-24781896.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "343bbc01ec1c47758c18bf4de4c85562d1b9e5d9206e326d2ca1fb0a313e0a3e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "liverpool",
+          "crop": null,
+          "retouch": [],
+          "alt": "A long Georgian terrace of red-brick houses with black railings in Liverpool, the street running away towards the city centre."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7688358.jpg",
+      "source": "pexels",
+      "pexelsId": 7688358,
+      "page": "https://www.pexels.com/photo/close-up-of-a-neon-sign-7688358/",
+      "photographer": "Taryn Elliott",
+      "photographerProfile": "https://www.pexels.com/@taryn-elliott/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7688358/pexels-photo-7688358.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4000,
+      "height": 5000,
+      "sha256": "a7b6fb6d3fe030481094ac3cf689e45848c2757fc49c077eb656bcbb39b067f9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "neon-peace",
+          "crop": null,
+          "retouch": [],
+          "alt": "A pink neon-style hand making a peace sign, glowing on a pale tiled wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6583363.jpg",
+      "source": "pexels",
+      "pexelsId": 6583363,
+      "page": "https://www.pexels.com/photo/hand-of-a-person-fanning-color-swatches-6583363/",
+      "photographer": "cottonbro studio",
+      "photographerProfile": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6583363/pexels-photo-6583363.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4040,
+      "height": 6060,
+      "sha256": "d11bdc96f1458b275672bbaec6f44338d5401f90f0f75d0f7570bf150884e5d9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "swatches",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hand fanning out a deck of colour swatches over woven fabric samples."
+        }
+      ]
+    }
+  ]
+}
